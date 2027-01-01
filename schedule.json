@@ -1,15 +1,15 @@
 {
- "note": "Posting times for Design Computed (Morocco clock = GMT). Read by the Google Apps Script DC Publisher Alarm. 2 reels a day from 2026-12-23 (user, followers' peaks): 08:00 and 12:30, each with a retry 30 min later; 23:00/23:30 = backup (posts only a reel whose slot was missed). evening = Instagram + story + YouTube + LinkedIn. morning = TikTok drafts 1 h before each slot.",
+ "note": "Posting times for Design Computed (Morocco clock = GMT). Read by the Google Apps Script DC Publisher Alarm. 2 reels a day from 2027-01-02 (user, followers' peak 12:00-18:00): 12:30 (story) and 18:00 (workshop clip), each with a retry 30 min later; 23:00/23:30 = backup (posts only a reel whose slot was missed). evening = Instagram + story + YouTube + LinkedIn. morning = TikTok drafts 1 h before each slot.",
  "evening": [
-  "08:00",
-  "08:30",
   "12:30",
   "13:00",
+  "18:00",
+  "18:30",
   "23:00",
   "23:30"
  ],
  "morning": [
-  "07:00",
-  "11:30"
+  "11:30",
+  "17:00"
  ]
 }
